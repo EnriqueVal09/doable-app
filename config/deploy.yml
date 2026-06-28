@@ -2,7 +2,7 @@
 service: doable
 
 # Name of the container image (use your-user/app-name on external registries).
-image: doable
+image: enrike/doable
 
 # Deploy to these servers.
 servers:
